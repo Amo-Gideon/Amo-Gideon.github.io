@@ -95,13 +95,13 @@ redirect_from:
       <span class="project-type">Retrieval-augmented generation</span>
       <h3>Campus Knowledge Base RAG</h3>
       <p>A knowledge-assistant project exploring document ingestion, retrieval, and grounded question answering for campus information.</p>
-      <div class="project-links"><a href="https://github.com/Amo-Gideon" target="_blank" rel="noopener">GitHub profile</a></div>
+      <div class="project-links"><a href="https://github.com/Amo-Gideon/Campus-Knowledge-Base-RAG" target="_blank" rel="noopener">GitHub repository</a></div>
     </article>
     <article class="project-card">
       <span class="project-type">Agent systems · In development</span>
       <h3>Local Agent Harness</h3>
       <p>Building the foundations of a tool-using agent loop with local models, structured tool execution, state, memory, and evaluation.</p>
-      <div class="project-links"><a href="https://github.com/Amo-Gideon" target="_blank" rel="noopener">GitHub profile</a></div>
+      <div class="project-links"><span>Currently in development</span></div>
     </article>
   </div>
   <p class="home-note">Project status is stated transparently: ongoing research and works in progress are not presented as completed publications or released products.</p>
