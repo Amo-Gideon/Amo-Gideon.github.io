@@ -1,27 +1,21 @@
-# Appau Gideon Kofi Amo — academic website
+# Gideon Kofi Amo Appau — Academic Website
 
-Source for [amo-gideon.github.io](https://amo-gideon.github.io), built with the
-[Academic Pages](https://github.com/academicpages/academicpages.github.io)
-Jekyll template (Minimal Mistakes fork) and served by GitHub Pages.
+Personal academic website built with the [al-folio](https://github.com/alshedivat/al-folio) Jekyll theme, customized with a deep-teal palette.
 
-## Layout
+## Edit content
+- **Homepage / bio:** `_pages/about.md` (profile photo: `assets/img/profile.png`)
+- **Projects:** `_projects/*.md` (listed on `_pages/projects.md`)
+- **Publications / thesis:** `_bibliography/papers.bib`
+- **CV:** `_data/cv.yml` and PDF at `assets/pdf/Appau_Gideon_CV.pdf`
+- **Theme colors / fonts:** `_sass/_variables.scss`, `_sass/_themes.scss` (Roboto + Roboto Slab)
 
-- `_config.yml` — site-wide settings and author profile/sidebar
-- `_pages/` — About (front page), CV, Publications/Talks/Teaching/Portfolio index pages
-- `_publications/` — one Markdown file per publication (front matter = citation metadata)
-- `_talks/`, `_teaching/`, `_portfolio/` — same idea, one file per item
-- `files/` — downloadable files (CV PDF lives here)
-- `images/` — profile photo and site images
+## Deploy (GitHub Pages via GitHub Actions)
+1. Push the `main` branch to `Amo-Gideon/Amo-Gideon.github.io`.
+2. In the GitHub repository, go to **Settings → Pages** and set **Source** to **GitHub Actions**.
+3. The `.github/workflows/deploy.yml` workflow builds Jekyll (with ImageMagick for responsive images) and publishes to the `gh-pages` branch.
 
-## Editing
-
-1. Edit the relevant Markdown file (front matter + body).
-2. Commit and push — GitHub Pages rebuilds the site automatically in about a minute.
-
-Local preview (optional, needs Ruby + bundler):
-
+## Local preview (requires Ruby 3.3+ and ImageMagick)
 ```bash
 bundle install
-bundle exec jekyll serve -l -H localhost
-# then open http://localhost:4000
+bundle exec jekyll serve
 ```

@@ -1,0 +1,64 @@
+- title: Education
+  type: time_table
+  contents:
+    - year: "2024 – 2027"
+      location: Suzhou, China
+      title: M.S. in Software Engineering (AI/ML)
+      institution: University of Science and Technology of China (USTC)
+      maindescription: "Advisor: Assoc. Res. Pengkun Wang · Chinese Government Scholarship (CSC) recipient. CGPA: 3.06/4.3."
+    - year: "2018 – 2022"
+      location: Winneba, Ghana
+      title: B.Sc. in Information Technology Education
+      institution: University of Education, Winneba
+      maindescription: "First Class Honours, Top 10% of class. CGPA: 3.61/4.0."
+
+- title: Research & Work Experience
+  type: time_table
+  contents:
+    - year: "2025 – Present"
+      location: USTC, Suzhou
+      title: Master's Thesis Research — Class-Adaptive Sharpness-Aware Minimization
+      institution: University of Science and Technology of China (USTC)
+      description:
+        - "Proposed a frozen log-scarcity prior for SAM improving CIFAR-100-LT tail accuracy by +2.50 points at IR=100 (4 seeds) and +2.18 at IR=200 (8 seeds) over matched Focal-SAM."
+        - "Designed and falsified an online sharpness-feedback controller (SFCA) under three pre-specified tests."
+    - year: "Mar – Apr 2026"
+      location: Remote
+      title: Machine Learning Intern
+      institution: Future Interns
+      description:
+        - "Developed end-to-end ML pipelines for time-series forecasting and NLP classification."
+        - "Applied transformer models (BERT/DistilBERT) for sentiment analysis, candidate ranking, and resume screening."
+    - year: "Nov 2022 – Aug 2023"
+      location: Ghana
+      title: IT Assistant
+      institution: Akenten Appiah Menkah University
+      description:
+        - "Automated data workflows with Python, reducing processing time by 40%."
+        - "Managed SQL databases of 5,000+ records and optimized query performance."
+
+- title: Technical Skills
+  type: list_groups
+  contents:
+    - category: Languages
+      items:
+        - name: Python, JavaScript, SQL, Java, Bash
+    - category: ML & Optimization
+      items:
+        - name: PyTorch, scikit-learn, Transformers, SAM
+    - category: LLM & Agents
+      items:
+        - name: LangChain, LangGraph, AutoGen, FAISS, Chroma
+    - category: Tools
+      items:
+        - name: Git, Docker, Linux, Gradio
+
+- title: Certifications
+  type: time_table
+  contents:
+    - year: "2025"
+      title: NVIDIA — LLM RAG Agent Fundamentals
+    - year: "2025"
+      title: DeepLearning.AI — Advanced Learning Algorithms
+    - year: "2025"
+      title: DeepLearning.AI — Supervised Machine Learning
