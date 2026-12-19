@@ -2,7 +2,7 @@
 layout: page
 title: Applied Machine Learning Pipelines
 description: Time-series forecasting, transformer-based NLP classification, and resume-screening pipelines.
-importance: 4
+importance: 3
 category: work
 ---
 

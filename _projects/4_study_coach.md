@@ -2,7 +2,7 @@
 layout: page
 title: AI Study Coach (Multi-Agent System)
 description: Role-specialized multi-agent LLM system for personalized study planning and real-time tutoring.
-importance: 3
+importance: 2
 category: work
 ---
 
