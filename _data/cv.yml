@@ -27,8 +27,9 @@
       title: Machine Learning Intern
       institution: Future Interns
       description:
-        - "Developed end-to-end ML pipelines for time-series forecasting and NLP classification."
-        - "Applied transformer models (BERT/DistilBERT) for sentiment analysis, candidate ranking, and resume screening."
+        - "Built a 6-month sales time-series forecasting pipeline."
+        - "Fine-tuned BERT/DistilBERT for ticket classification with sentiment-based priority routing."
+        - "Built an AI recruitment tool combining spaCy/NLTK resume parsing with LLM-based job matching."
     - year: "Nov 2022 – Aug 2023"
       location: Ghana
       title: IT Assistant
