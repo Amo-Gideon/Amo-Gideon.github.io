@@ -5,7 +5,6 @@ permalink: /projects/
 description: Research on class-adaptive optimization for long-tailed recognition, and applied projects in agentic RAG, multi-agent LLM systems, and machine learning.
 nav: true
 nav_order: 2
-display_categories: []
 horizontal: false
 ---
 
